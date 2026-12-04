@@ -6,3 +6,14 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" height="40" />
 <img src="https://img.icons8.com/color/96/cyber-security.png" height="40" />
 </div>
+
+##
+
+<div>
+<a href="https://www.linkedin.com/in/reginaldo-pereira-a7ab8a452" target="_blank">
+  <img src="https://devicon-website.vercel.app/api/linkedin/original.svg" height="40" />
+</a>
+<a href="mailto:reginaldoaspereira@protonmail.com">
+  <img src="https://img.icons8.com/color/96/proton-mail.png" height="40" />
+</a>
+</div>
