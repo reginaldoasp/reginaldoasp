@@ -6,6 +6,8 @@ Segurança:
 - Blue Team 
 - IA (SIEM/SOAR)
 
+##
+
 <div>
 <img src="https://img.icons8.com/color/96/cyber-security.png" height="40" />
 <img src="https://devicon-website.vercel.app/api/java/original.svg" height="40" />
