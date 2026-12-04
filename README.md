@@ -14,6 +14,6 @@
   <img src="https://devicon-website.vercel.app/api/linkedin/original.svg" height="40" />
 </a>
 <a href="mailto:reginaldoaspereira@protonmail.com">
-  <img src="https://img.icons8.com/color/96/proton-mail.png" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/proton-mail.svg" height="40" />
 </a>
 </div>
