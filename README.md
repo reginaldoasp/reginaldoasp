@@ -1,7 +1,5 @@
 ## Olá, eu sou Reginaldo Pereira!
-<sub>
-# `Desenvolvedor de sistemas, especialista em segurança cibernética corporativa, bancaria e institucional e uso de IA.`
-</sub>
+<sub> `Desenvolvedor de sistemas, especialista em segurança cibernética corporativa, bancaria e institucional e uso de IA.` </sub>
 
 Segurança: 
 - SOC (Centro de Operações de Segurança)
