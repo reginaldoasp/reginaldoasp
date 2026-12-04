@@ -1,5 +1,5 @@
 ## Olá, eu sou Reginaldo Pereira!
-<sub> `Formado em Análise e Desenvolvimento de Sistemas. Inglês avançado.` </sub>
+<p> `Formado em Análise e Desenvolvimento de Sistemas. Inglês avançado.` </p>
 
 - Linguagens: Java, C# (.NET)
 - Cloud: AWS (API Gateways, WAF)
