@@ -1,10 +1,10 @@
 ## Olá, eu sou Reginaldo Pereira!
 <sub> `Formado em Análise e Desenvolvimento de Sistemas. Inglês avançado.` </sub>
 
-• Linguagens: Java, C# (.NET)
-• Cloud: AWS (API Gateways, WAF)
-• Programa: Back-end
-• APIs: RUST, Zero Tust
+- Linguagens: Java, C# (.NET)
+- Cloud: AWS (API Gateways, WAF)
+- Programa: Back-end
+- APIs: RUST, Zero Tust
 
 Segurança: 
 - SOC (Centro de Operações de Segurança)
