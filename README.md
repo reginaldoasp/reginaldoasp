@@ -4,5 +4,5 @@
 <img src="https://devicon-website.vercel.app/api/csharp/original.svg" height="40" />
 <img src="https://devicon-website.vercel.app/api/spring/original.svg" height="40" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" height="40" />
-<img src="https://img.icons8.com/3d-fluency/94/shield.png" height="40" />
+<img src="https://img.icons8.com/color/96/cyber-security.png" height="40" />
 </div>
