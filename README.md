@@ -33,5 +33,5 @@ REDE:
 
 CONTATOS:
 <div>
-<a href="mailto:reginaldoaspereira@protonmail.com"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/proton-mail.svg" height="40" /></a><a href="mailto:reginaldoaspereira@gmail.com"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/gmail.svg" height="40" /></a>
+<a href="mailto:reginaldoaspereira@protonmail.com"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/proton-mail.svg" height="40" /></a> <a href="mailto:reginaldoaspereira@gmail.com"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/gmail.svg" height="40" /></a>
 </div>
