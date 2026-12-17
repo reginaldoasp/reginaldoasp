@@ -7,7 +7,7 @@
 
 Segurança: 
 - SOC (Centro de Operações de Segurança)
-- Blue Team 
+- Purple Team 
 - IA (SIEM/SOAR)
 
 ##
