@@ -29,10 +29,8 @@ REDE:
 <a href="https://www.linkedin.com/in/reginaldo-pereira-a7ab8a452" target="_blank"><img src="https://devicon-website.vercel.app/api/linkedin/original.svg" height="40" /></a>
 
 ##
-CONTATOS:
-  <a href="mailto:reginaldoaspereira@protonmail.com"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/proton-mail.svg" height="40" /></a>
-</div>
 
-<a href="mailto:reginaldoaspereira@gmail.com"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/gmail.svg" height="40" /></a>
+CONTATOS:
+<a href="mailto:reginaldoaspereira@protonmail.com"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/proton-mail.svg" height="40" /></a>
+</div> <a href="mailto:reginaldoaspereira@gmail.com"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/gmail.svg" height="40" /></a>
 </div>
-Contato: reginaldoaspereira@gmail.com
