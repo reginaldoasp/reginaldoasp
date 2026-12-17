@@ -1,11 +1,13 @@
 <sub> `Formado em Análise e Desenvolvimento de Sistemas. Inglês avançado. `</sub>
 
-Segurança: 
+
+Segurança cibernética:
 - SOC (Centro de Operações de Segurança)
 - Purple Team 
 - IA (SIEM/SOAR)
 
-Desenvolvimento:
+
+Desenvolvimento de sistemas:
 - Linguagens: Java, C# (.NET)
 - Cloud: AWS (API Gateways, WAF)
 - Programa: Back-end
