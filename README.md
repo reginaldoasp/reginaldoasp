@@ -1,4 +1,4 @@
-<sub> `Formado em Análise e Desenvolvimento de Sistemas. Inglês avançado. `</sub>
+<`Formado em Análise e Desenvolvimento de Sistemas. Inglês avançado. `/>
 
 Segurança cibernética:
 - SOC (Centro de Operações de Segurança)
@@ -17,7 +17,6 @@ Desenvolvimento de sistemas:
 <img src="https://img.icons8.com/color/96/cyber-security.png" height="40" />
 <img src="https://devicon-website.vercel.app/api/java/original.svg" height="40" />
 <img src="https://devicon-website.vercel.app/api/csharp/original.svg" height="40" />
-<img src="https://devicon-website.vercel.app/api/spring/original.svg" height="40" />
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" height="35" />
 <img src="https://devicon-website.vercel.app/api/git/original.svg" height="40" />
 </div>
