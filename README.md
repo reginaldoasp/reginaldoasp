@@ -1,5 +1,5 @@
 `Formado em Análise e Desenvolvimento de Sistemas. Especialista em segurança cibernética.
-- Inglês avançado. `
+Inglês avançado. `
 
 Segurança cibernética:
 - SOC (Centro de Operações de Segurança)
