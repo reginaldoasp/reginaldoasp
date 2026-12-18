@@ -1,5 +1,4 @@
-`Formado em Análise e Desenvolvimento de Sistemas. Especialista em segurança cibernética.
-Inglês avançado. `
+`Formado em Análise e Desenvolvimento de Sistemas. Especialista em segurança cibernética.`
 
 Segurança cibernética:
 - SOC (Centro de Operações de Segurança)
@@ -24,7 +23,12 @@ Desenvolvimento de sistemas:
 
 ##
 
-REDE:
+IDIOMAS:
+- Inglês Avançado.
+
+##
+
+REDES:
 <div>
 <a href="https://www.linkedin.com/in/reginaldo-pereira-a7ab8a452" target="_blank"><img src="https://devicon-website.vercel.app/api/linkedin/original.svg" height="40" /></a>
 </div>
