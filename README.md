@@ -1,4 +1,4 @@
-<`Formado em Análise e Desenvolvimento de Sistemas. Inglês avançado. `/>
+`Formado em Análise e Desenvolvimento de Sistemas. Inglês avançado. `
 
 Segurança cibernética:
 - SOC (Centro de Operações de Segurança)
